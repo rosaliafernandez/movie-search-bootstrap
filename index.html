@@ -28,6 +28,22 @@
       <ul class="list-group container" id="lista">
       </ul>
     </div>
+<!-- Offcanvas Superior -->
+<div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasTop" aria-labelledby="offcanvasTopLabel">
+  <div class="offcanvas-header">
+    <h2 class="offcanvas-title" id="offcanvasTopLabel">Detalles de la película</h2>
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <p><strong>Sinopsis:</strong> <span id="offcanvasOverview"></span></p>
+    <p><strong>Géneros:</strong> <span id="offcanvasGenres"></span></p>
+    <div class="btn-group dropend">
+      <button type="button" class="btn btn-sm btn-outline-light" id="dropdownInfo">Más información</button>
+      <ul class="dropdown-menu" id="dropdownMenu" aria-labelledby="dropdownInfo"></ul>
+    </div>
+  </div>
+</div>
+    
   </main>
 
   <footer class="text-muted py-3">
